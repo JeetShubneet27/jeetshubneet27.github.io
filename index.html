@@ -4,69 +4,55 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shubneet</title>
-<meta name="claude:search" content="Personal academic website of an AI and machine learning researcher, with pages for research, publications, experience, projects and contact. The home page shows a grid of image patches that merge into larger tokens around the cursor, like a Vision Transformer. A researcher homepage or academic portfolio.">
+<meta name="claude:search" content="Academic homepage of an AI and machine learning researcher with pages for research, publications, experience, projects and contact. Clean white layout with serif headings, a profile column and a year-by-year publication list. A researcher homepage or academic CV site.">
 <meta name="description" content="Shubneet, AI/ML researcher working on efficient Vision Transformers.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100,600;112,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap bar">
-<a class="me" href="index.html"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i class="c"></i></span>Shubneet</a>
+<a class="me" href="index.html">Shubneet</a>
 <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="experience.html">Experience</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="index.html" aria-current="page">About</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="experience.html">Experience</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a></nav>
 </div></header>
-<main id="main">
+<main id="main" class="wrap">
 
-<section class="hero"><div class="wrap hgrid">
-<div class="htext">
-<h1>Shubneet</h1>
-<p class="role">AI/ML researcher, efficient Vision Transformers</p>
-<p class="bio">I work on making vision models cheaper to run without losing accuracy, mainly through token merging in Vision Transformers. I'm a final-year B.E. student in Computer Science (AI/ML) at Chandigarh University, India, and a TEEP research intern at the CVIT Lab, National Central University, Taiwan.</p>
-<div class="act"><a class="btn fill" href="publications.html">Publications</a><a class="btn" href="research.html">Research</a><a class="btn" href="mailto:jeetshubneet27@gmail.com">Email</a></div>
-</div>
-<figure class="panel">
-<canvas id="tok" aria-label="Animated grid of image patches merging into larger tokens"></canvas>
-<figcaption>Token merging, live: patches near your cursor merge into one token.</figcaption>
-</figure>
-</div></section>
-
-<section class="band"><div class="wrap two">
-<div>
-<h2>Highlights</h2>
-<ul class="hl">
-<li><span class="tag">Best Paper Award, ICICC-2026</span><strong>Reinforcement Learning Approaches for Personalized Treatment Recommendations in Chronic Disease Management</strong><span class="muted">Innovative Computing and Communications, Springer LNNS.</span></li>
-<li><span class="tag">Accepted</span><strong>CSC-ViT, Ubi-Media 2027, Japan</strong><span class="muted">Vision Transformer paper from the CVIT Lab. Second author.</span></li>
-<li><span class="tag">In progress</span><strong>Token merging with a guarantee</strong><span class="muted">A merging cascade for ViTs that bounds the change in the model's output.</span></li>
+<div class="profile">
+<aside class="side">
+<div class="mono" aria-hidden="true">S</div>
+<h1 class="name">Shubneet</h1>
+<p class="aff">B.E. Computer Science and Engineering (AI/ML)<br>Chandigarh University, India</p>
+<p class="aff">TEEP Research Intern, CVIT Lab<br>National Central University, Taiwan</p>
+<ul class="links">
+<li><a href="mailto:jeetshubneet27@gmail.com">jeetshubneet27@gmail.com</a></li>
+<li><a href="https://www.scopus.com/authid/detail.uri?authorId=60161177100">Scopus</a></li>
+<li><a href="https://orcid.org/0009-0004-9748-380X">ORCID</a></li>
+<li><a href="https://github.com/JeetShubneet27">GitHub</a></li>
 </ul>
-</div>
-<div>
+</aside>
+<div class="body">
+<p>I am an AI/ML researcher working on efficient Vision Transformers. Vision Transformers cut an image into patches and process each patch as a token, so their cost grows with the number of patches. My current work at the CVIT Lab, National Central University (Prof. Chih-Yang Lin) is on token merging: combining redundant tokens so the model does less work, and bounding how much that can change its output.</p>
+<p>Before this I worked on reinforcement learning, federated and privacy-preserving learning, and explainable AI. My paper on reinforcement learning for personalized treatment recommendation received the Best Paper Award at ICICC-2026 (Springer). I am a final-year B.E. student in Computer Science and Engineering (AI/ML) at Chandigarh University.</p>
+<p class="interests"><span>Interests:</span> efficient deep learning, Vision Transformers, reinforcement learning, trustworthy machine learning.</p>
+
 <h2>News</h2>
-<ul class="news">
-<li><span class="d">Dec 2026</span><span>Finishing the TEEP internship at NCU; token-merging journal manuscript under revision with lab mentors.</span></li>
-<li><span class="d">2026</span><span>CSC-ViT accepted at Ubi-Media 2027, Japan.</span></li>
-<li><span class="d">2026</span><span>Best Paper Award at ICICC-2026 (Springer).</span></li>
-<li><span class="d">Aug 2026</span><span>Joined the CVIT Lab, National Central University, Taiwan, as a TEEP research intern under Prof. Chih-Yang Lin.</span></li>
-</ul>
-</div>
-</div></section>
+<table class="news"><tbody>
+<tr><th>Dec 2026</th><td>Token-merging journal manuscript in revision with the CVIT Lab.</td></tr>
+<tr><th>2026</th><td>CSC-ViT accepted at Ubi-Media 2027, Japan (second author).</td></tr>
+<tr><th>2026</th><td>Best Paper Award at ICICC-2026 for RL-based treatment recommendation.</td></tr>
+<tr><th>Aug 2026</th><td>Joined the CVIT Lab, National Central University, Taiwan, as a TEEP research intern.</td></tr>
+</tbody></table>
 
-<section class="band tint"><div class="wrap">
-<h2>Research interests</h2>
-<div class="interests">
-<div><h3>Efficient vision models</h3><p>Token merging and pruning for Vision Transformers, with guarantees on accuracy.</p></div>
-<div><h3>Reinforcement learning</h3><p>Decision-making agents, from treatment recommendation to explainable navigation.</p></div>
-<div><h3>Trustworthy ML</h3><p>Federated, privacy-preserving and explainable models for health and city data.</p></div>
+<h2>Selected publications</h2>
+<ol class="cites"><li><div class="ct">Reinforcement Learning Approaches for Personalized Treatment Recommendations in Chronic Disease Management</div><div class="ca"><b>Shubneet</b>, Anushka Raj Yadav, Navjot Singh Talwandi</div><div class="cv"><i>Innovative Computing and Communications</i>, Lecture Notes in Networks and Systems, pp. 623-634, 2026. <a href="https://doi.org/10.1007/978-3-032-30310-3_50">doi:10.1007/978-3-032-30310-3_50</a><span class="award">Best Paper Award</span></div></li><li><div class="ct">Evaluating the Effectiveness of Generative Adversarial Networks (GANs) in Creating Synthetic Datasets for Healthcare Applications</div><div class="ca"><b>Shubneet</b>, Anushka Raj Yadav, Partha Chanda, Arnab Das, Prodipta Das Gupta, Navjot Singh Talwandi</div><div class="cv"><i>Proceedings of Data Analytics and Management</i>, Lecture Notes in Networks and Systems, pp. 15-26, 2026. <a href="https://doi.org/10.1007/978-3-032-03527-1_2">doi:10.1007/978-3-032-03527-1_2</a></div></li><li><div class="ct">Optimizing TinyML Models for Real-Time Environmental Monitoring: A Comparative Study of Compression Techniques</div><div class="ca"><b>Shubneet</b>, Anushka Raj Yadav, Partha Chanda, Shiyabrinta Bhowmik, Mohammad Yasir Bin Taleb Abrar, Navjot Singh Talwandi</div><div class="cv"><i>Proceedings of Data Analytics and Management</i>, Lecture Notes in Networks and Systems, pp. 27-37, 2026. <a href="https://doi.org/10.1007/978-3-032-02831-0_3">doi:10.1007/978-3-032-02831-0_3</a></div></li><li><div class="ct">Improving Fairness and Bias Detection in Machine Learning Systems</div><div class="ca"><b>Shubneet</b>, Hai Tao, Anushka Raj Yadav, Mohammed Abdul Matheen, Navjot Singh Talwandi, Dayang N. A. Jawawi</div><div class="cv"><i>Proceedings of the 3rd International Conference on Intelligent Technology, System and Service for Internet of Everything</i>, Lecture Notes in Electrical Engineering, pp. 126-135, 2026. <a href="https://doi.org/10.1007/978-981-92-3681-7_9">doi:10.1007/978-981-92-3681-7_9</a></div></li><li><div class="ct">AI-Driven Bio-Haptic Feedback Architectures for Semi-Autonomous Surgical Robotic Systems</div><div class="ca"><b>Shubneet</b>, Anushka Raj Yadav, Ahmed A. Elngar, Navjot Singh Talwandi</div><div class="cv"><i>Integrating Bio-Haptic Intelligence in Surgical Robotics</i>, IGI Global, pp. 191-228, 2026. <a href="https://doi.org/10.4018/979-8-2600-0358-9.ch007">doi:10.4018/979-8-2600-0358-9.ch007</a></div></li></ol>
+<p><a href="publications.html">All publications</a></p>
 </div>
-</div></section>
+</div>
 </main>
-<footer class="foot"><div class="wrap fgrid">
-<div><strong>Shubneet</strong><br>AI/ML researcher<br>Chandigarh University, India and National Central University, Taiwan</div>
-<div><a href="mailto:jeetshubneet27@gmail.com">jeetshubneet27@gmail.com</a><br><a href="https://orcid.org/0009-0004-9748-380X">ORCID</a> &nbsp; <a href="https://www.scopus.com/authid/detail.uri?authorId=60161177100">Scopus</a></div>
-<div class="muted">Last updated December 2026</div>
-</div></footer>
+<footer class="foot"><div class="wrap"><span>Shubneet</span><a href="mailto:jeetshubneet27@gmail.com">jeetshubneet27@gmail.com</a><span>Last updated December 2026</span></div></footer>
 <script src="site.js"></script>
 </body>
 </html>

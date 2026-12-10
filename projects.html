@@ -4,42 +4,32 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Projects</title>
-<meta name="claude:search" content="Personal academic website of an AI and machine learning researcher, with pages for research, publications, experience, projects and contact. The home page shows a grid of image patches that merge into larger tokens around the cursor, like a Vision Transformer. A researcher homepage or academic portfolio.">
+<meta name="claude:search" content="Academic homepage of an AI and machine learning researcher with pages for research, publications, experience, projects and contact. Clean white layout with serif headings, a profile column and a year-by-year publication list. A researcher homepage or academic CV site.">
 <meta name="description" content="Projects, skills and certificates of Shubneet.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100,600;112,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap bar">
-<a class="me" href="index.html"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i class="c"></i></span>Shubneet</a>
+<a class="me" href="index.html">Shubneet</a>
 <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="index.html">Home</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="experience.html">Experience</a><a href="projects.html" aria-current="page">Projects</a><a href="contact.html">Contact</a></nav>
+<nav id="nav" aria-label="Main"><a href="index.html">About</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="experience.html">Experience</a><a href="projects.html" aria-current="page">Projects</a><a href="contact.html">Contact</a></nav>
 </div></header>
-<main id="main">
-<section class="phead"><div class="wrap"><h1>Projects</h1><p>Research code and applied projects, with the tools behind them.</p></div><div class="strip" aria-hidden="true"></div></section><section class="band"><div class="wrap"><div class="proj"><article class="card"><span class="tag">Research code</span><h3>Guaranteed token-merging cascade for ViTs</h3><p>Merges image tokens in stages and stops when the bound on the output change would be exceeded.</p><div class="stack"><span>PyTorch</span><span>timm</span><span>ViT</span></div></article><article class="card"><span class="tag">Computer vision, HCI</span><h3>Gesture-based mouse control</h3><p>Moves the cursor and clicks from hand landmarks tracked by a webcam in real time.</p><div class="stack"><span>Python</span><span>OpenCV</span><span>MediaPipe</span><span>PyAutoGUI</span></div></article><article class="card"><span class="tag">Predictive modelling</span><h3>Earthquake risk prediction</h3><p>Models patterns in seismic records to estimate earthquake risk and give early-warning signals.</p><div class="stack"><span>Python</span><span>scikit-learn</span></div></article><article class="card"><span class="tag">Data analytics</span><h3>Twitter analytics dashboard</h3><p>Interactive Power BI dashboard of Twitter engagement: likes, retweets, impressions and media views.</p><div class="stack"><span>Power BI</span></div></article><article class="card"><span class="tag">Policy analytics</span><h3>Labour force survey dashboard</h3><p>Dashboard of employment trends and workforce participation from labour force survey data.</p><div class="stack"><span>Power BI</span><span>Excel</span></div></article></div></div></section>
-<section class="band tint"><div class="wrap two wide">
-<div><h2 class="sec first">Skills</h2><dl class="skills">
-<dt>Languages</dt><dd>Python, R, SQL</dd>
-<dt>Deep learning</dt><dd>PyTorch, TensorFlow, scikit-learn, Vision Transformers</dd>
-<dt>Vision and NLP</dt><dd>OpenCV, MediaPipe, spaCy, NLTK, BERT</dd>
-<dt>Data</dt><dd>pandas, NumPy, Matplotlib, Seaborn, Power BI, Streamlit</dd>
-<dt>Tools</dt><dd>Git and GitHub, Docker, Linux, Jupyter, Google Colab</dd>
-</dl></div>
-<div><h2 class="sec first">Certificates</h2><ul class="plain">
-<li>Google Data Analytics Professional Certificate</li>
-<li>IBM Data Analytics with Excel and R</li>
-<li>IBM Introduction to Data Science</li>
-<li>Microsoft AI and ML Engineering</li>
-</ul></div>
-</div></section></main>
-<footer class="foot"><div class="wrap fgrid">
-<div><strong>Shubneet</strong><br>AI/ML researcher<br>Chandigarh University, India and National Central University, Taiwan</div>
-<div><a href="mailto:jeetshubneet27@gmail.com">jeetshubneet27@gmail.com</a><br><a href="https://orcid.org/0009-0004-9748-380X">ORCID</a> &nbsp; <a href="https://www.scopus.com/authid/detail.uri?authorId=60161177100">Scopus</a></div>
-<div class="muted">Last updated December 2026</div>
-</div></footer>
+<main id="main" class="wrap">
+<header class="ph"><h1>Projects</h1></header><div class="cv-row"><div class="when">PyTorch, timm</div><div><h3>Token-merging cascade for Vision Transformers</h3><p>Merges image tokens in stages and stops when a bound on the output change would be exceeded. Research code.</p></div></div><div class="cv-row"><div class="when">Python, OpenCV, MediaPipe, PyAutoGUI</div><div><h3>Gesture-based mouse control</h3><p>Moves the cursor and clicks from webcam hand landmarks in real time.</p></div></div><div class="cv-row"><div class="when">Python, scikit-learn</div><div><h3>Earthquake risk prediction</h3><p>Models patterns in seismic records to estimate earthquake risk.</p></div></div><div class="cv-row"><div class="when">Power BI</div><div><h3>Twitter analytics dashboard</h3><p>Power BI dashboard of engagement: likes, retweets, impressions and media views.</p></div></div><div class="cv-row"><div class="when">Power BI, Excel</div><div><h3>Labour force survey dashboard</h3><p>Employment trends and workforce participation from labour force survey data.</p></div></div><h2 class="sep">Skills</h2>
+<table class="kv"><tbody>
+<tr><th>Languages</th><td>Python, R, SQL</td></tr>
+<tr><th>Deep learning</th><td>PyTorch, TensorFlow, scikit-learn, Vision Transformers</td></tr>
+<tr><th>Vision and NLP</th><td>OpenCV, MediaPipe, spaCy, NLTK, BERT</td></tr>
+<tr><th>Data</th><td>pandas, NumPy, Matplotlib, Seaborn, Power BI, Streamlit</td></tr>
+<tr><th>Tools</th><td>Git, Docker, Linux, Jupyter, Google Colab</td></tr>
+</tbody></table>
+<h2 class="sep">Certificates</h2>
+<ul class="plain"><li>Google Data Analytics Professional Certificate</li><li>IBM Data Analytics with Excel and R</li><li>IBM Introduction to Data Science</li><li>Microsoft AI and ML Engineering</li></ul></main>
+<footer class="foot"><div class="wrap"><span>Shubneet</span><a href="mailto:jeetshubneet27@gmail.com">jeetshubneet27@gmail.com</a><span>Last updated December 2026</span></div></footer>
 <script src="site.js"></script>
 </body>
 </html>
