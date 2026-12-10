@@ -4,13 +4,13 @@ const mb=document.getElementById("menu"),nav=document.getElementById("nav");
 if(mb&&nav)mb.addEventListener("click",()=>{const o=nav.classList.toggle("open");mb.setAttribute("aria-expanded",o)});
 
 /* publication filters */
-const F=document.getElementById("filters"),Q=document.getElementById("q"),L=document.getElementById("publist"),E=document.getElementById("empty");
-if(F&&L){
-  let cur="All",q="";
-  const apply=()=>{let n=0;for(const li of L.querySelectorAll("li[data-tags]")){const ok=(cur==="All"||li.dataset.tags.split("|").includes(cur))&&li.textContent.toLowerCase().includes(q);li.hidden=!ok;if(ok)n++}for(const s of L.querySelectorAll(".yr"))s.hidden=!s.querySelector("li:not([hidden])");E.hidden=n>0};
-  F.addEventListener("click",ev=>{const b=ev.target.closest("button");if(!b)return;cur=b.dataset.t;for(const x of F.children)x.setAttribute("aria-pressed",x===b);apply()});
-  Q.addEventListener("input",()=>{q=Q.value.trim().toLowerCase();apply()});
-  const h=location.hash.slice(1);if(h){const b=F.querySelector(`button[data-slug="${CSS.escape(h)}"]`);if(b)b.click()}
+const T=document.getElementById("topic"),Q=document.getElementById("q"),L=document.getElementById("publist"),E=document.getElementById("empty");
+if(T&&L){
+  const apply=()=>{const cur=T.value,q=Q.value.trim().toLowerCase();let n=0;
+    for(const li of L.querySelectorAll("li[data-tags]")){const ok=(cur==="All"||li.dataset.tags.split("|").includes(cur))&&li.textContent.toLowerCase().includes(q);li.hidden=!ok;if(ok)n++}
+    for(const s of L.querySelectorAll(".yr"))s.hidden=!s.querySelector("li:not([hidden])");E.hidden=n>0};
+  T.addEventListener("change",apply);Q.addEventListener("input",apply);
+  const h=location.hash.slice(1);if(h){const o=[...T.options].find(x=>x.dataset.slug===h);if(o){T.value=o.value;apply()}}
 }
 
 /* copy email */
