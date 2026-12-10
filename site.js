@@ -42,14 +42,11 @@ if(cv){
   const draw=now=>{
     const t=still?9:(now-t0)/1000;cx.clearRect(0,0,W,H);
     let px=mx,py=my;if(!still&&now-last>2500){const k=now/1000;px=W*(.5+.33*Math.sin(k*.5));py=H*(.5+.28*Math.sin(k*.83))}
-    const rad=S*3.6,done=new Set(),gap=Math.max(2,S*.12);
-    if(t>1.2)for(let j=0;j<R-1;j+=2)for(let i=0;i<C-1;i+=2){const d=Math.hypot((i+1)*S-px,(j+1)*S-py);if(d>=rad)continue;done.add(j*C+i);
-      const q=[cells[j*C+i],cells[j*C+i+1],cells[(j+1)*C+i],cells[(j+1)*C+i+1]],avg=[0,1,2].map(k=>q.reduce((s,x)=>s+x.c[k],0)/4);
-      cx.fillStyle=rgb(avg,1);cx.beginPath();cx.roundRect(i*S+gap/2,j*S+gap/2,S*2-gap,S*2-gap,S*.3);cx.fill();
-      cx.strokeStyle=`rgba(20,52,110,${.5+.5*(1-d/rad)})`;cx.lineWidth=2;cx.stroke()}
-    for(const c of cells){const b=(c.j-c.j%2)*C+(c.i-c.i%2);if(done.has(b))continue;
-      const p=Math.min(1,Math.max(0,(t-c.dl)/.5)),s=(S-gap)*(.4+.6*p);
-      cx.fillStyle=rgb(c.c,.15+.85*p);cx.beginPath();cx.roundRect(c.i*S+(S-s)/2,c.j*S+(S-s)/2,s,s,S*.18);cx.fill()}
+    const rad=S*3.4,gap=Math.max(2,S*.12);
+    for(const c of cells){const p=Math.min(1,Math.max(0,(t-c.dl)/.5)),s=(S-gap)*(.4+.6*p),x=c.i*S+(S-s)/2,y=c.j*S+(S-s)/2;
+      const d=t>1.2?Math.hypot((c.i+.5)*S-px,(c.j+.5)*S-py):1e9;
+      cx.fillStyle=rgb(c.c,.15+.85*p);cx.beginPath();cx.roundRect(x,y,s,s,S*.18);cx.fill();
+      if(d<rad){cx.strokeStyle=`rgba(20,52,110,${.25+.75*(1-d/rad)})`;cx.lineWidth=1.5+1.5*(1-d/rad);cx.stroke()}}
   };
   const loop=now=>{if(!running)return;draw(now);requestAnimationFrame(loop)};
   const io=new IntersectionObserver(es=>{const v=es[0].isIntersecting;if(v&&!running&&!still){running=true;requestAnimationFrame(loop)}else if(!v)running=false});

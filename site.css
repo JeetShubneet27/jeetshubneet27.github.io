@@ -44,11 +44,18 @@ main{padding-block:44px 64px}
 .side{position:sticky;top:96px;align-self:start}
 .photo{display:block;width:160px;height:160px;border-radius:50%;object-fit:cover;margin-bottom:18px;border:1px solid var(--line)}
 .mono{width:120px;height:120px;border-radius:50%;background:var(--soft);border:1px solid var(--line);display:grid;place-items:center;font:600 52px "Source Serif 4",Georgia,serif;color:var(--acc);margin-bottom:18px}
-.name{font-size:32px;margin-bottom:12px}
+.name{font-size:32px;margin-bottom:4px}
+.role{font-weight:600;color:var(--acc);margin:0 0 14px}
 .aff{color:var(--muted);font-size:15.5px;line-height:1.5;margin-bottom:12px}
 .links{list-style:none;padding:0;margin:16px 0 0;font-size:15.5px;line-height:2}
 .links a{overflow-wrap:anywhere}
-.interests span{font-weight:600}
+.intro{font-family:"Source Serif 4",Georgia,serif;font-size:21px;line-height:1.45;margin:2px 0 18px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;margin:26px 0 6px;border-top:2px solid var(--ink)}
+.facts div{display:grid;padding:12px 0;border-bottom:1px solid var(--line)}
+.facts .k{font-weight:600}
+.facts .v{color:var(--muted);font-size:15.5px}
+@media(max-width:520px){.facts{grid-template-columns:1fr}}
+.more{margin-top:14px}
 @media(max-width:760px){.profile{grid-template-columns:1fr;gap:20px}.side{position:static}.photo{display:block;width:160px;height:160px;border-radius:50%;object-fit:cover;margin-bottom:18px;border:1px solid var(--line)}
 .photo{width:112px;height:112px}}
 
@@ -110,3 +117,16 @@ details .ct{font-size:16px}
 
 .foot{border-top:1px solid var(--line);padding-block:24px;font-size:15px;color:var(--muted)}
 .foot .wrap{display:flex;flex-wrap:wrap;gap:6px 24px}
+
+/* projects */
+.projects{margin-top:22px;border-top:2px solid var(--ink)}
+.proj{display:grid;grid-template-columns:220px minmax(0,1fr);gap:8px 32px;padding:22px 0;border-bottom:1px solid var(--line)}
+.metric{display:grid;align-content:start;gap:4px}
+.metric .big{font:600 34px/1.05 "Source Serif 4",Georgia,serif;color:var(--acc);white-space:nowrap}
+.metric .cap{font-size:14.5px;color:var(--muted);line-height:1.45}
+.proj h3{margin-bottom:2px}
+.proj .stack{color:var(--muted);font-size:15px;margin:0 0 8px}
+.proj ul{margin:0;padding-left:1.1em}
+@media(max-width:640px){.proj{grid-template-columns:1fr}}
+.foot .upd{margin-left:auto}
+@media(max-width:600px){.foot .upd{margin-left:0}}
