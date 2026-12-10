@@ -13,19 +13,6 @@ SITE = "https://jeetshubneet27.github.io/shubneet.github.io/"
 PAGES = [("index.html", "About"), ("research.html", "Research"), ("publications.html", "Publications"),
          ("experience.html", "Experience"), ("projects.html", "Projects"), ("contact.html", "Contact")]
 
-PATENTS = [
- ("Distributed neuromorphic computing for urban management and predictive maintenance in smart cities", "202511085018"),
- ("Adaptive IoT system for disaster prediction and dynamic response", "202511059516"),
- ("Automated smart parcel delivery system", "202511059529"),
- ("Multimodal urban incident prediction and early warning system", "202611002065"),
- ("Adaptive biofeedback and environmental control system", "202511112392"),
- ("Holographic interface for remote medical diagnosis in rural India", "202511062716"),
- ("Context-aware federated learning for privacy-preserving IoT adaptation", "202611002039"),
- ("Personalized health monitoring using IoT biometrics and behavioral analysis", "202511131124"),
- ("Multimodal smart urban energy grid optimization and fault prevention", "202511132524"),
- ("Self-mutating neural firewall with randomized activation pathways", "202511132529"),
- ("Federated learning wearable IoT system for chronic disease management", "202611002039"),
-]
 
 def authors(au):
     return ", ".join("<b>Shubneet</b>" if x.strip() == "Shubneet" else e(x.strip()) for x in au.split(","))
@@ -142,7 +129,7 @@ page("research.html", "Research", "Research themes of Shubneet: reinforcement le
 # ---------- Publications: sidebar filters + featured paper + list ----------
 topics = ["All", "Vision", "RL", "Federated", "Trustworthy AI", "NLP and GenAI", "Health", "Environment", "Security", "Efficient ML", "Robotics", "Education"]
 best = next(p for p in S if p[6] == BEST)
-pb = '<header class="ph"><h1>Publications</h1><p class="lede">Papers and book chapters indexed in Scopus, and published patent applications.</p></header>'
+pb = '<header class="ph"><h1>Publications</h1><p class="lede">Papers and book chapters indexed in Scopus.</p></header>'
 pb += '<div class="toolbar"><label for="q" class="vh">Search publications</label><input class="search" id="q" type="search" placeholder="Search title or author"><label for="topic" class="vh">Topic</label><select id="topic" class="search sel">' + "".join(f'<option value="{e(t)}" data-slug="{t.lower().replace(" ", "-")}">{e("All topics" if t == "All" else t)}</option>' for t in topics) + '</select></div>'
 pb += f'<div class="featured"><p class="fl">Best Paper Award, ICICC-2026</p><a class="ft" href="https://doi.org/{e(best[6])}">{e(best[0])}</a><p class="fa">{authors(best[1])}</p><p class="fv">Springer LNNS, {best[5]}</p></div>'
 pb += '<div id="publist">'
@@ -150,8 +137,7 @@ for y in sorted({p[5] for p in S}, reverse=True):
     pb += f'<section class="yr"><h2>{y}</h2><ol class="cites">' + "".join(cite(p) for p in S if p[5] == y and p[6] != BEST) + '</ol></section>'
 pb += '</div><p class="empty" id="empty" hidden>No publications match. Clear the search or choose All.</p>'
 pb += '<h2 class="sub">Book chapters</h2><ol class="cites">' + "".join(cite(p, False) for p in CH) + '</ol>'
-pb += '<details class="pat"><summary>Patent applications, Indian Patent Office</summary><ol class="patents">' + "".join(f'<li><span>{e(t)}</span><span class="pn">{e(n)}</span></li>' for t, n in PATENTS) + '</ol></details>'
-page("publications.html", "Publications", "Publications, book chapters and patent applications by Shubneet.", pb)
+page("publications.html", "Publications", "Publications and book chapters by Shubneet.", pb)
 
 # ---------- Experience: timeline + side cards ----------
 xb = '<header class="ph"><h1>Experience</h1></header><div class="xlayout"><ol class="timeline">'
