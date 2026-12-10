@@ -10,11 +10,12 @@ if(F&&L){
   const apply=()=>{let n=0;for(const li of L.querySelectorAll("li[data-tags]")){const ok=(cur==="All"||li.dataset.tags.split("|").includes(cur))&&li.textContent.toLowerCase().includes(q);li.hidden=!ok;if(ok)n++}for(const s of L.querySelectorAll(".yr"))s.hidden=!s.querySelector("li:not([hidden])");E.hidden=n>0};
   F.addEventListener("click",ev=>{const b=ev.target.closest("button");if(!b)return;cur=b.dataset.t;for(const x of F.children)x.setAttribute("aria-pressed",x===b);apply()});
   Q.addEventListener("input",()=>{q=Q.value.trim().toLowerCase();apply()});
+  const h=location.hash.slice(1);if(h){const b=F.querySelector(`button[data-slug="${CSS.escape(h)}"]`);if(b)b.click()}
 }
 
 /* copy email */
 const cp=document.getElementById("copy");
-if(cp)cp.addEventListener("click",async()=>{try{await navigator.clipboard.writeText("jeetshubneet27@gmail.com");cp.textContent="Copied"}catch(err){cp.textContent="Select to copy"}setTimeout(()=>cp.textContent="Copy",2200)});
+if(cp)cp.addEventListener("click",async()=>{try{await navigator.clipboard.writeText("jeetshubneet27@gmail.com");cp.textContent="Copied"}catch(err){cp.textContent="Select to copy"}setTimeout(()=>cp.textContent="Copy email",2200)});
 
 /* home: an image cut into patch tokens; tokens near the cursor merge 2x2 */
 const cv=document.getElementById("tok");
