@@ -42,13 +42,15 @@ main{padding-block:44px 64px}
 /* about */
 .profile{display:grid;grid-template-columns:230px minmax(0,1fr);gap:48px}
 .side{position:sticky;top:96px;align-self:start}
+.photo{display:block;width:160px;height:160px;border-radius:50%;object-fit:cover;margin-bottom:18px;border:1px solid var(--line)}
 .mono{width:120px;height:120px;border-radius:50%;background:var(--soft);border:1px solid var(--line);display:grid;place-items:center;font:600 52px "Source Serif 4",Georgia,serif;color:var(--acc);margin-bottom:18px}
 .name{font-size:32px;margin-bottom:12px}
 .aff{color:var(--muted);font-size:15.5px;line-height:1.5;margin-bottom:12px}
 .links{list-style:none;padding:0;margin:16px 0 0;font-size:15.5px;line-height:2}
 .links a{overflow-wrap:anywhere}
 .interests span{font-weight:600}
-@media(max-width:760px){.profile{grid-template-columns:1fr;gap:20px}.side{position:static}.mono{width:88px;height:88px;font-size:38px}}
+@media(max-width:760px){.profile{grid-template-columns:1fr;gap:20px}.side{position:static}.photo{display:block;width:160px;height:160px;border-radius:50%;object-fit:cover;margin-bottom:18px;border:1px solid var(--line)}
+.photo{width:112px;height:112px}}
 
 .news{border-collapse:collapse;width:100%}
 .news th{text-align:left;font-weight:600;white-space:nowrap;vertical-align:top;padding:7px 18px 7px 0;width:6.5em}
