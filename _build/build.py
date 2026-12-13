@@ -9,7 +9,7 @@ ORCID = "https://orcid.org/0009-0004-9748-380X"
 SCOPUS = "https://www.scopus.com/authid/detail.uri?authorId=60161177100"
 GITHUB = "https://github.com/JeetShubneet27"
 LINKEDIN = "https://www.linkedin.com/in/shubneet"
-SITE = "https://jeetshubneet27.github.io/shubneet.github.io/"
+SITE = "https://jeetshubneet27.github.io/"
 PAGES = [("index.html", "About"), ("research.html", "Research"), ("publications.html", "Publications"),
          ("experience.html", "Experience"), ("projects.html", "Projects"), ("contact.html", "Contact")]
 
