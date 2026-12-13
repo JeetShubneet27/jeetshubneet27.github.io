@@ -1,4 +1,4 @@
-# Scopus-indexed documents for author ID 60161177100 (read from Scopus, 10 Dec 2026).
+# Scopus-indexed documents for author ID 60161177100 (read from Scopus, 14 Dec 2026).
 # Titles, authors, pages and DOIs from Crossref; years follow Scopus.
 # fields: title, authors, series, book, pages, year, doi, tags, kind
 LNNS = "Lecture Notes in Networks and Systems"
@@ -60,5 +60,7 @@ CH = [
  ("Intelligent Transportation Systems: Architectures, Applications, and Future Directions", "Shubneet, Anushka Raj Yadav", "CRC Press", "Artificial Intelligence and Fuzzy Logic for Next-Generation Intelligent Transportation Systems", "1-18", 2026, "10.1201/9781003649670-1", ["Robotics"]),
  ("AI-Driven Bio-Haptic Feedback Architectures for Semi-Autonomous Surgical Robotic Systems", "Shubneet, Anushka Raj Yadav, Ahmed A. Elngar, Navjot Singh Talwandi", "IGI Global", "Integrating Bio-Haptic Intelligence in Surgical Robotics", "191-228", 2026, "10.4018/979-8-2600-0358-9.ch007", ["Robotics", "Health"]),
  ("Case Study: Symbiotic Harmony on the Factory Floor: Human-Robot Collaboration in Smart Manufacturing", "Jaspreet Singh, Shubneet, Anushka Raj Yadav, Hamid Bezzout", "CRC Press", "Cyber-Physical Resilience: Cultivating Symbiotic Architectures Beyond Traditional Control", "135-157", 2026, "10.1201/9781003797821-8", ["Robotics"]),
+ ("Mitigating Data Leakage in Gen-AI Cloud Uploads: Detection Frameworks and Best Practices", "Lourdu Akhila Yeruva, Shubneet, Anushka Raj Yadav", "Wiley", "Securing Uncontrolled Gen-AI Upload-Induced Data Leakage", "57-94", 2026, "10.1002/9781394491148.ch3", ["Security", "NLP and GenAI"]),
+ ("AI-Driven Digital Twins for 6G-Enabled Urban Traffic Optimization", "Saurabh Yadav, Imene Elhachfi Essoussi, Ankish Nair, Shubneet, Anushka Raj Yadav", "Wiley", "Future of Urban Intelligence", "1-27", 2026, "10.1002/9781394491117.ch1", ["Robotics", "Environment"]),
 ]
 BEST = "10.1007/978-3-032-30310-3_50"
