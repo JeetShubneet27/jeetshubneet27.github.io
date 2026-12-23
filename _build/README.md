@@ -10,3 +10,5 @@ The HTML pages in the repository root are generated. Edit the sources here, then
 - `build.py` holds the page text and layout. `site.css`, `site.js` and `photo.jpg` in the root are edited by hand.
 
 Folders starting with `_` are not published by GitHub Pages.
+
+`last_sync.txt` holds the time of the last completed weekly Scopus check (Taiwan time). The weekly task reads it to decide whether a check is still due.
